@@ -1,0 +1,15 @@
+# prevedeni fajlovi
+*.class
+bin/
+out/
+
+# Eclipse
+.metadata/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# operativni sistem
+.DS_Store
+Thumbs.db
